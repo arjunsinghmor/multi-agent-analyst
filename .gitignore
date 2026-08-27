@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Per-run logs, figures, and intermediate work. Noisy, and may contain
+# rows from your dataset. Never commit.
+runs/
+
+# Datasets. Commit small public samples only; keep real data out.
+data/*
+!data/.gitkeep
+!data/sample_*.csv
+
+# Keep the dir, not its contents
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
